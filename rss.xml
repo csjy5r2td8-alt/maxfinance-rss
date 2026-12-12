@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:11:02 +0000</lastBuildDate>
+    <item>
+      <title>A taxa mista ganhou terreno no crédito à habitação</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</link>
+      <description>A taxa mista tornou-se a escolha dominante nos novos contratos de crédito à habitação em Portugal.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dinheiro como presente de Natal: como ensinar os mais novos a poupar?</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/educacao-financeira-para-criancas-no-natal</link>
+      <description>O Natal é uma época de partilha e de troca de presentes. Para muitas crianças e adolescentes, receber dinheiro de pais, avós ou outros familiares é já uma tradição.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/educacao-financeira-para-criancas-no-natal</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Menos dívidas, mais liberdade: um objetivo para 2027</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/reduzir-dividas-em-2027-plano-e-prioridades</link>
@@ -56,20 +70,6 @@
       <description>**A utilização da Garantia Pública continua a crescer na Rede Maxfinance e já representa 35% das operações de crédito habitação realizadas nos primeiros nove meses de 2026, mais cinco pontos**</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/garantia-publica-ganha-peso-e-atinge-35-na-rede-maxfinance</guid>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tenho créditos por pagar. Ainda posso comprar casa?</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/comprar-casa-com-creditos-por-pagar-e-possivel</link>
-      <description>Paga a prestação do carro, tem um crédito pessoal em curso e começa a pensar em comprar casa.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/comprar-casa-com-creditos-por-pagar-e-possivel</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Crédito pessoal: uma prestação mais baixa significa realmente pagar menos?</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/credito-pessoal-prestacao-baixa-nao-e-credito-barato</link>
-      <description>Na hora de contratar um crédito pessoal, a prestação mensal é, muitas vezes, o primeiro elemento a que os consumidores prestam atenção.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/credito-pessoal-prestacao-baixa-nao-e-credito-barato</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
