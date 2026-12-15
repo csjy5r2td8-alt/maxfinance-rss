@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:23:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:43:06 +0000</lastBuildDate>
+    <item>
+      <title>Emprestar dinheiro a familiares: como evitar problemas financeiros e pessoais?</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/emprestar-dinheiro-familiares-cuidados</link>
+      <description>Emprestar dinheiro a um familiar pode parecer um gesto natural de solidariedade, sobretudo quando alguém próximo atravessa dificuldades financeiras.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/emprestar-dinheiro-familiares-cuidados</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>O dinheiro a dois: encontrar uma fórmula de gestão que funcione</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/dinheiro-dois-como-gerir-contas-do-casal</link>
+      <description>Viver a dois também implica tomar decisões financeiras em conjunto. A renda ou prestação da casa, as compras, as contas e os objetivos de poupança fazem parte da vida comum.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/dinheiro-dois-como-gerir-contas-do-casal</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A taxa mista ganhou terreno no crédito à habitação</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</link>
@@ -56,20 +70,6 @@
       <description>A morte de um familiar é um momento emocionalmente difícil, ao qual se juntam, muitas vezes, preocupações financeiras e burocráticas.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/credito-habitacao-e-se-um-titular-morre</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O lado menos visível das compras online de Natal</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/compras-online-no-natal-como-evitar-fraudes</link>
-      <description>Comprar presentes pela internet é cómodo, permite comparar preços e evita deslocações às lojas.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/compras-online-no-natal-como-evitar-fraudes</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Garantia Pública ganha peso e atinge 35% na Rede Maxfinance</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/garantia-publica-ganha-peso-e-atinge-35-na-rede-maxfinance</link>
-      <description>**A utilização da Garantia Pública continua a crescer na Rede Maxfinance e já representa 35% das operações de crédito habitação realizadas nos primeiros nove meses de 2026, mais cinco pontos**</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/garantia-publica-ganha-peso-e-atinge-35-na-rede-maxfinance</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
