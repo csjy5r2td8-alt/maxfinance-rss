@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:46:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:47:46 +0000</lastBuildDate>
+    <item>
+      <title>Dezembro é o último mês do ano Quais as despesas que podem ajudar a reduzir o IRS?</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/despesas-dedutiveis-no-irs-ate-31-de-dezembro</link>
+      <description>Com o final de 2026 à porta, é altura de fazer um balanço das finanças pessoais e perceber de que forma algumas despesas podem contribuir para reduzir o IRS a liquidar em 2027.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/despesas-dedutiveis-no-irs-ate-31-de-dezembro</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Onde guardar as poupanças? O papel dos depósitos a prazo</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/depositos-prazo-onde-guardar-poupancas</link>
@@ -63,13 +70,6 @@
       <description>Um automóvel novo pode representar conforto, segurança ou uma solução para as necessidades da família. Mas o preço anunciado é apenas uma parte da despesa.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/comprar-carro-novo-custos-alem-da-prestacao</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A prestação da casa continua a pesar no orçamento das famílias</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/prestacao-da-casa-450-euros-o-que-fazer</link>
-      <description>A prestação da casa é uma das despesas mais importantes do orçamento familiar.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/prestacao-da-casa-450-euros-o-que-fazer</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
