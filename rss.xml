@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:47:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:37:17 +0000</lastBuildDate>
+    <item>
+      <title>Amortizar o crédito à habitação vai ficar mais simples em 2027</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/amortizacao-do-credito-habitacao-sem-comissao</link>
+      <description>Quem tem crédito à habitação e consegue colocar algum dinheiro de parte pode ponderar amortizar uma parte da dívida. Até agora, essa decisão podia implicar uma comissão de reembolso antecipado.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/amortizacao-do-credito-habitacao-sem-comissao</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Dezembro é o último mês do ano Quais as despesas que podem ajudar a reduzir o IRS?</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/despesas-dedutiveis-no-irs-ate-31-de-dezembro</link>
@@ -62,13 +69,6 @@
       <link>https://www.maxfinance.pt/pt-pt/blog/garantia-publica-jovens-prorrogada-ate-2027</link>
       <description>A Garantia Pública para o crédito à habitação destinado a jovens vai manter-se durante mais um ano, até 31 de dezembro de 2027.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/garantia-publica-jovens-prorrogada-ate-2027</guid>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O carro novo pode esperar. As contas não.</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/comprar-carro-novo-custos-alem-da-prestacao</link>
-      <description>Um automóvel novo pode representar conforto, segurança ou uma solução para as necessidades da família. Mas o preço anunciado é apenas uma parte da despesa.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/comprar-carro-novo-custos-alem-da-prestacao</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
