@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:53:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:04:17 +0000</lastBuildDate>
+    <item>
+      <title>Pequenas despesas, grandes contas: uma revisão ao orçamento familiar</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/rever-o-orcamento-familiar-e-despesas-fixas</link>
+      <description>Há despesas que passam quase despercebidas porque saem da conta todos os meses.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/rever-o-orcamento-familiar-e-despesas-fixas</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Amortizar o crédito à habitação vai ficar mais simples em 2027</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/amortizacao-do-credito-habitacao-sem-comissao</link>
@@ -63,13 +70,6 @@
       <description>O início de um novo ano é muitas vezes acompanhado por objetivos: poupar mais, controlar despesas ou concretizar projetos.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/reduzir-dividas-em-2027-plano-e-prioridades</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Garantia Pública para jovens prolongada até 2027 e alargada à construção</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/garantia-publica-jovens-prorrogada-ate-2027</link>
-      <description>A Garantia Pública para o crédito à habitação destinado a jovens vai manter-se durante mais um ano, até 31 de dezembro de 2027.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/garantia-publica-jovens-prorrogada-ate-2027</guid>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
