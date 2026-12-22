@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:04:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:45:20 +0000</lastBuildDate>
+    <item>
+      <title>Será que guardar pouco dinheiro todos os meses faz diferença?</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/poupanca-automatica-pequenos-montantes-mensais</link>
+      <description>Poupar dinheiro é um objetivo de muitas famílias portuguesas, mas nem sempre é fácil concretizá-lo.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/poupanca-automatica-pequenos-montantes-mensais</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pequenas despesas, grandes contas: uma revisão ao orçamento familiar</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/rever-o-orcamento-familiar-e-despesas-fixas</link>
@@ -63,13 +70,6 @@
       <description>O Natal é uma época de partilha e de troca de presentes. Para muitas crianças e adolescentes, receber dinheiro de pais, avós ou outros familiares é já uma tradição.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/educacao-financeira-para-criancas-no-natal</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Menos dívidas, mais liberdade: um objetivo para 2027</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/reduzir-dividas-em-2027-plano-e-prioridades</link>
-      <description>O início de um novo ano é muitas vezes acompanhado por objetivos: poupar mais, controlar despesas ou concretizar projetos.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/reduzir-dividas-em-2027-plano-e-prioridades</guid>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
