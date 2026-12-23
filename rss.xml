@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:45:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:35:43 +0000</lastBuildDate>
+    <item>
+      <title>O fim da comissão de amortização pode chegar aos spreads dos novos créditos</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/comissao-de-amortizacao-e-spreads-do-credito</link>
+      <description>A possibilidade de amortizar antecipadamente o crédito à habitação sem pagar comissão é uma mudança relevante para quem já tem um empréstimo.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/comissao-de-amortizacao-e-spreads-do-credito</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Será que guardar pouco dinheiro todos os meses faz diferença?</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/poupanca-automatica-pequenos-montantes-mensais</link>
@@ -63,13 +70,6 @@
       <description>A taxa mista tornou-se a escolha dominante nos novos contratos de crédito à habitação em Portugal.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</guid>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dinheiro como presente de Natal: como ensinar os mais novos a poupar?</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/educacao-financeira-para-criancas-no-natal</link>
-      <description>O Natal é uma época de partilha e de troca de presentes. Para muitas crianças e adolescentes, receber dinheiro de pais, avós ou outros familiares é já uma tradição.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/educacao-financeira-para-criancas-no-natal</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
