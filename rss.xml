@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:35:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:30:10 +0000</lastBuildDate>
+    <item>
+      <title>O Natal também se faz à estrada: prepare o orçamento da viagem</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/orcamento-da-viagem-de-natal-como-planear</link>
+      <description>O Natal também pode significar quilómetros na estrada.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/orcamento-da-viagem-de-natal-como-planear</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>O fim da comissão de amortização pode chegar aos spreads dos novos créditos</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/comissao-de-amortizacao-e-spreads-do-credito</link>
@@ -63,13 +70,6 @@
       <description>Viver a dois também implica tomar decisões financeiras em conjunto. A renda ou prestação da casa, as compras, as contas e os objetivos de poupança fazem parte da vida comum.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/dinheiro-dois-como-gerir-contas-do-casal</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A taxa mista ganhou terreno no crédito à habitação</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</link>
-      <description>A taxa mista tornou-se a escolha dominante nos novos contratos de crédito à habitação em Portugal.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/taxa-mista-no-credito-habitacao-como-funciona</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
