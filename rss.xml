@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:29:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:17:05 +0000</lastBuildDate>
+    <item>
+      <title>Um aumento salarial não tem de significar mais despesas</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/aumento-salarial-como-poupar-o-dinheiro-extra</link>
+      <description>Receber um aumento salarial é uma boa notícia. Mas, passados alguns meses, há quem perceba que o dinheiro extra parece ter desaparecido.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/aumento-salarial-como-poupar-o-dinheiro-extra</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quando o inesperado chega à carteira</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/despesas-inesperadas-como-proteger-o-orcamento</link>
+      <description>Uma avaria no automóvel, um eletrodoméstico que deixa de funcionar ou uma despesa de saúde podem surgir sem aviso.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/despesas-inesperadas-como-proteger-o-orcamento</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>O Natal também se faz à estrada: prepare o orçamento da viagem</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/orcamento-da-viagem-de-natal-como-planear</link>
@@ -56,20 +70,6 @@
       <description>Ter dinheiro de parte é importante. Mas, depois de constituir uma poupança, surge outra decisão: onde a guardar?</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/depositos-prazo-onde-guardar-poupancas</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Emprestar dinheiro a familiares: como evitar problemas financeiros e pessoais?</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/emprestar-dinheiro-familiares-cuidados</link>
-      <description>Emprestar dinheiro a um familiar pode parecer um gesto natural de solidariedade, sobretudo quando alguém próximo atravessa dificuldades financeiras.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/emprestar-dinheiro-familiares-cuidados</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>O dinheiro a dois: encontrar uma fórmula de gestão que funcione</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/dinheiro-dois-como-gerir-contas-do-casal</link>
-      <description>Viver a dois também implica tomar decisões financeiras em conjunto. A renda ou prestação da casa, as compras, as contas e os objetivos de poupança fazem parte da vida comum.</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/dinheiro-dois-como-gerir-contas-do-casal</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
