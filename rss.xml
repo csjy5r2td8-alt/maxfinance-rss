@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>MaxfinanceRSS</generator>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:17:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:15:53 +0000</lastBuildDate>
+    <item>
+      <title>O banco avaliou a casa por menos do que o preço de compra. E agora?</title>
+      <link>https://www.maxfinance.pt/pt-pt/blog/avaliacao-bancaria-abaixo-do-preco-de-compra</link>
+      <description>Encontrou a casa que procurava, chegou a acordo com o vendedor e começou a tratar do crédito à habitação.</description>
+      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/avaliacao-bancaria-abaixo-do-preco-de-compra</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Um aumento salarial não tem de significar mais despesas</title>
       <link>https://www.maxfinance.pt/pt-pt/blog/aumento-salarial-como-poupar-o-dinheiro-extra</link>
@@ -63,13 +70,6 @@
       <description>Com o final de 2026 à porta, é altura de fazer um balanço das finanças pessoais e perceber de que forma algumas despesas podem contribuir para reduzir o IRS a liquidar em 2027.</description>
       <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/despesas-dedutiveis-no-irs-ate-31-de-dezembro</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Onde guardar as poupanças? O papel dos depósitos a prazo</title>
-      <link>https://www.maxfinance.pt/pt-pt/blog/depositos-prazo-onde-guardar-poupancas</link>
-      <description>Ter dinheiro de parte é importante. Mas, depois de constituir uma poupança, surge outra decisão: onde a guardar?</description>
-      <guid isPermaLink="true">https://www.maxfinance.pt/pt-pt/blog/depositos-prazo-onde-guardar-poupancas</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
